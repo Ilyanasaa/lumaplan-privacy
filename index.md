@@ -44,4 +44,4 @@ If this policy ever changes, the updated version will be posted at this address 
 
 ## Contact
 
-Questions about this policy: **stakoradev1@gmail.com**
+Questions about this policy: **Ilya Naseka**, ilyanaseka@gmail.com
